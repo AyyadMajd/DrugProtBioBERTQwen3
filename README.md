@@ -4,7 +4,7 @@ Given a PubMed abstract with one chemical and one protein marked, predict how th
 
 **Main result:** fine-tuning an entity-aware BioBERT raised positive micro-F1 from **66.35% to 86.20%** on 7,501 held-out pairs. It also beat a LoRA-adapted Qwen3-1.7B (84.58%).
 
-[Report](docs/report.pdf) · [Slides](docs/slides.pdf) · [Video](TODO-video-link)
+[Report](docs/report.pdf) · [Slides](docs/slides.pdf) 
 
 ## Example
 
@@ -105,11 +105,6 @@ python src/score.py --gold data/processed/test.jsonl --pred output/majority.json
 - The model needs chemical and protein mentions to be marked already.
 - It got none of the 15 test examples of the three rarest relation types right. One of those types had no training examples.
 
-## Team
-
-Yanji Gao, Yongqi Huang, Jin Jiang and Majd Ayyad. Final project for CIS 5300, University of Pennsylvania.
-
-**My contribution (Majd Ayyad):** TODO: list the parts you personally built.
 
 ## References
 
